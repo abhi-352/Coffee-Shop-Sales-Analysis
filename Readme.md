@@ -40,7 +40,7 @@ The interactive dashboard provides insights such as:
 * **Store Location Performance**
 * **Top-Selling Products**
 * **Weekday Order Trends**
-![Coffee Shop Sales Dashboard](Screenshot 2024-02-15 143928.png)
+![Coffee Shop Sales Dashboard](https://github.com/abhi-352/Coffee-Shop-Sales-Analysis/blob/main/Screenshot%202024-02-15%20143928.png)
 
 ---
 
